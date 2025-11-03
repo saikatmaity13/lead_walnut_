@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+pip-freeze.txt
+pip-log.txt
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Generated data files
+# We want to keep the original data.csv, but ignore generated CSVs
+data/extracted_content.csv
+data/features.csv
+data/features_advanced.csv
+data/duplicates.csv
+
+# Generated models
+# We commit the code, not the large model files
+models/
+*.pkl
+*.joblib
+
+# Generated visualizations
+visualizations/
+
+# IDE / Editor config
+.vscode/
+.idea/
